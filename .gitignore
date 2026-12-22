@@ -1,0 +1,5 @@
+*.musicxml
+*.mxl
+*.mid
+*.mp3
+.DS_Store
